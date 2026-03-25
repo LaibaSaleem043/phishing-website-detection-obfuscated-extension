@@ -160,23 +160,23 @@ Then open:
 
 ```bash
 http://127.0.0.1:5000
-```bash
+```
 
 ---
 
 ## 🧪 Example URLs
 
-🚨 Phishing
+### 🚨 Phishing
 http://paypa1-login-secure.com
 http://update-banking-info-support.net
 http://facebook-security-check-verify.gq
 
-✅ Legitimate
+### ✅ Legitimate
 https://www.google.com
 https://www.microsoft.com
 https://www.github.com
 
-📊 Models & Files
+### 📊 Models & Files
 phishing_mnb.pkl → Naive Bayes model
 vectorizer.pkl → Feature extractor
 phishing.pkl → Alternate/combined model
@@ -193,21 +193,11 @@ Dataset/ → Training data
 
 ---
 
-🤝 Contributing
 
-Contributions are welcome!
-
-Fork the repository
-Create a new branch
-Make improvements
-Submit a Pull Request 🚀
-
----
-
-📜 License
+## 📜 License
 
 This project is licensed under the MIT License.
 
 ---
-👥 Authors
+## 👥 Authors
 Laiba Saleem
